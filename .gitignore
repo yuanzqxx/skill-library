@@ -1,0 +1,29 @@
+# ---- 嵌套的第三方技能仓库：各自独立管理，不作为本仓库内容 ----
+# 这三个目录各自是完整 git 仓库（nature-skills 88.7 MB /
+# scientific-agent-skills 769.3 MB），由它们自己的 remote 负责版本化。
+nature-skills/
+research-paper-writing/
+scientific-agent-skills/
+
+# ---- 本仓库自己的目录级技能（DSH 会扫描 <项目根>/.agents/skills）----
+# 说明：这里故意用不带前导斜杠的写法。它会在本仓库任何层级匹配 .agents/，
+# 同时也覆盖了上述子仓库内部的 .agents/，避免 git add -A 时误加。
+.agents/
+.dsh/skills/
+
+# ---- Python 缓存与虚拟环境 ----
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ---- 临时与编辑器产物 ----
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
